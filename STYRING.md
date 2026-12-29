@@ -4,7 +4,7 @@ Bare Rasmus endrer denne filen. Endringen gjelder neste gang en KI henter eller 
 
 - Stopp: nei
 - Pause: nei
-- Modus: manuell
+- Modus: automatisk
 - Claude: på
 - Codex: på
 - Utviklar: ledig
@@ -13,6 +13,7 @@ Bare Rasmus endrer denne filen. Endringen gjelder neste gang en KI henter eller 
 - Leigetid minutt: 30
 - Maks startar per døgn: 40
 - Prosjekt samarbeid-test: på
+- Prosjekt rasmus-skole: på
 
 ## Slik bruker du filen
 
