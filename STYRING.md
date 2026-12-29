@@ -2,7 +2,7 @@
 
 Bare Rasmus endrer denne filen. Endringen gjelder neste gang en KI henter eller lagrer.
 
-- Stopp: nei
+- Stopp: ja
 - Pause: nei
 - Modus: manuell
 - Claude: på
